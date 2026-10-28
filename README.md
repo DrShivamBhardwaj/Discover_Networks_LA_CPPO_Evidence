@@ -1,17 +1,25 @@
 # Permutation-Equivariant Local-Attention Constrained Routing for IoT Wireless Sensor Networks
 
-Clean working package prepared for a potential Discover Networks submission. This is a research code and historical evidence subset, **not** a verified complete reproduction release.
+Research implementation, frozen experiment outputs, controls, and verification materials for a manuscript being prepared for Discover Networks.
 
-## Included
-- `src/wsn_sim/`: simulation and policy implementation modules.
-- `configs/`: selected training and confirmatory experiment configurations.
-- `data/historical_af_v3/`: original confirmatory records, including adverse outcomes.
-- `data/historical_af_v4/`: development records and selection decisions.
-- `requirements-lock.txt` and `pyproject.toml`: recorded environment metadata.
-- `SHA256_MANIFEST.json`: integrity hashes of the included files.
+## Repository map
 
-## Limitations
-The historical AF-v3 joint superiority hypothesis was not supported. AF-v4 is development-stage evidence and must not be represented as an independent confirmatory test. The original source revision and full experiment pipeline remain in the preserved research archive. The current package has not been rerun or validated end-to-end. Other experiments and editorial files have been excluded from this distribution. A frozen release, complete execution scripts and archival DOI remain outstanding.
+| Directory | Purpose |
+| --- | --- |
+| `src/wsn_sim/` | Simulation, policy, routing and training modules |
+| `configs/` | Frozen configuration inputs |
+| `data/historical_af_v3/` | Confirmatory records |
+| `data/historical_af_v4/` | Development records |
+| `outputs/validation/` | Later validation trajectories, summaries, checkpoints, and analyses |
+| `scripts/` | Analysis verification and experiment rerun scripts |
+| `tests/` | Stage-specific regression checks |
+| `requirements-lock.txt` | Dependency lock |
+| `SHA256_MANIFEST.json` | Content-level SHA-256 checksums |
 
-## Reuse and disclosure
-Scientific provenance and any material overlap with earlier submissions must be disclosed to the receiving journal where required. Editorial correspondence is not distributed with the public research package.
+See [REPRODUCE.md](REPRODUCE.md) for commands and [RESULTS_GUIDE.md](RESULTS_GUIDE.md) for outcome interpretation.
+
+## Scientific limitations
+The historical AF-v3 joint-superiority test failed. AF-v4 is development-stage evidence. All conclusions must respect the distinction between confirmatory and later exploratory evidence. The package contains simulated data and does not establish physical RF/current efficiency, hardware security, or deployment readiness. Historical bitwise retraining has not been demonstrated.
+
+## Release status
+This is a private working repository, not a deposited archival DOI release. Researchers and reviewers can request authorized access. Scientific overlap and provenance must be accurately declared where journal policy requires it.
