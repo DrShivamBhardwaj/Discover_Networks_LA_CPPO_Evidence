@@ -24,7 +24,6 @@
   "requirements-lock.txt": "4390761ce8c86cbd0f0a103da9a499f2b7cc041da4614458d15f70e58d02277a",
   "src/wsn_sim/__init__.py": "39f53b783f70812236d4089dc6286897fa2a9be7b15159763616be4c68071fb7",
   "src/wsn_sim/af_v4.py": "2dae73f94a44b227a02cf508d183b043e1cc8036010b2f3c18209315247d0dec",
-  "src/wsn_sim/auth_policy.py": "9a1829234ae22c8b027404569e25060130df9c34af8f5d3f0f6b4fa76592a242",
   "src/wsn_sim/baselines.py": "67a7c40b5e64041da5238cf470af6113f9038715182157d8b0045a62f477a152",
   "src/wsn_sim/bounded_feedback.py": "22bcbda6387bb1a8afd2f430b8876fee0c3848f20ae642ecc72cdaaee6bddd0a",
   "src/wsn_sim/censored_feedback.py": "fff88085aa71ddaf61867affadc27a1e5d48ac7aa466c9fc638c9312005fd5a0",
